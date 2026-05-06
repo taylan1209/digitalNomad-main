@@ -1,0 +1,205 @@
+.svg-turkiye-haritasi {
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .svg-turkiye-haritasi svg {
+    width: 100%;
+    height: auto;
+  }
+  .il-isimleri {
+    position: absolute;
+    z-index: 2;
+  }
+  .il-isimleri div {
+    font-family: 'Open Sans';
+    display: inline-block;
+    background: #222;
+    color: #fff;
+    padding: 8px 16px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 4px;
+  }
+  
+  #svg-turkiye-haritasi path {
+    cursor: pointer;
+  }
+  #svg-turkiye-haritasi path:hover {
+    fill: #666;
+  }
+  #bolge-1 g path{
+    fill:#87cdde
+  }
+  #bolge-2 g path{
+    fill:#ac93a7
+  }
+  #bolge-3 g path{
+    fill:#ffb380
+  }
+  #bolge-4 g path{
+    fill:#cccccc
+  }
+  #bolge-5 g path{
+    fill:#decd87
+  }
+  #bolge-6 g path{
+    fill:#de8787
+  }
+  #bolge-7 g path{
+    fill:#aade87
+  }
+  
+  /* City Display Area */
+.city-display {
+    margin-top: 40px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    min-height: 300px;
+}
+
+#cityDisplayTitle {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.city-shape-container {
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+#citySvg {
+    max-width: 100%;
+    height: auto;
+    transition: all 0.3s ease;
+}
+
+#citySvg path {
+    fill: #3498db;
+    stroke: #2c3e50;
+    stroke-width: 2;
+    filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.2));
+    transition: all 0.3s ease;
+}
+
+#citySvg:hover path {
+    fill: #2980b9;
+    transform: scale(1.05);
+}
+
+.city-info {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 20px;
+}
+
+.city-info h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.city-info p {
+    color: #7f8c8d;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.city-info strong {
+    color: #2c3e50;
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Selected city styling */
+.selected-city {
+    opacity: 0.8 !important;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.selected-city path {
+    fill: #e74c3c !important;
+    stroke: #c0392b !important;
+    stroke-width: 2px;
+}
+
+/* Enhanced hover effects for cities */
+g[data-iladi]:hover {
+    opacity: 0.9;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+g[data-iladi]:hover path {
+    fill: #3498db !important;
+    transition: fill 0.2s ease;
+}
+
+/* Animation for city shape container */
+.city-shape-container {
+    transition: all 0.3s ease;
+}
+
+.city-shape-container:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .city-display {
+        margin-top: 20px;
+        padding: 20px;
+    }
+    
+    #cityDisplayTitle {
+        font-size: 20px;
+    }
+    
+    .city-shape-container {
+        min-height: 150px;
+    }
+    
+    #citySvg {
+        width: 150px;
+        height: 150px;
+    }
+}
+  
+  
