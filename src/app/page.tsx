@@ -1991,63 +1991,7 @@ after:origin-center after:transition"
           </div>
         </section>
 
-        <section className="px-4 md:px-6 lg:px-20">
-          <div className="mx-auto max-w-7xl">
-            <h2 className="text-center text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl lg:text-[36px]">
-              <span className="mx-auto block max-w-[26ch] text-4xl text-slate-900 sm:text-5xl md:text-6xl lg:max-w-[28ch] lg:text-7xl xl:max-w-[30ch] xl:text-8xl leading-normal">
-                Best Global Nomad{" "}
-                <span className="inline-block leading-[1.15] bg-gradient-to-b from-[#ff0000] via-[#ff4d4d] to-[#e30a17] bg-clip-text text-transparent">
-                  Groups
-                </span>
-              </span>
-            </h2>
-
-            <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {nomadGroups.map((group) => (
-                <article
-                  key={group.title}
-                  className="group relative isolate flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-white p-6 shadow-xl shadow-slate-200/70 transition hover:-translate-y-1 hover:border-[#e30a17]/40"
-                >
-                  <div
-                    className={`pointer-events-none absolute z-0 ${group.logoFrameClassName}`}
-                    aria-hidden="true"
-                  >
-                    <Image
-                      src={group.logo}
-                      alt=""
-                      fill
-                      sizes="260px"
-                      unoptimized
-                      aria-hidden="true"
-                      className="object-contain opacity-[0.12] grayscale saturate-0 contrast-125 transition duration-500 ease-out group-hover:scale-105 group-hover:opacity-[0.18]"
-                    />
-                  </div>
-                  <div className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-br from-white via-white/85 to-white/50" />
-                  <div className="relative z-10 flex flex-col">
-                    <p className="text-sm font-semibold tracking-[0.12em] text-[#e30a17]">
-                      {group.tag}
-                    </p>
-                    <h3 className="mt-3 text-2xl font-semibold text-slate-950">
-                      {group.title}
-                    </h3>
-                    <p className="mt-3 text-base leading-relaxed text-slate-700">
-                      {group.body}
-                    </p>
-                    <a
-                      href={group.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-5 inline-flex w-fit items-center gap-2 rounded-lg bg-[#e30a17] px-4 py-3 text-sm font-semibold !text-white shadow-lg shadow-red-200 transition hover:-translate-y-0.5 hover:bg-[#bf0813]"
-                    >
-                      Visit Group
-                      <ArrowUpRight className="h-4 w-4" />
-                    </a>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        
       </main>
 
       {/* FOOTER */}
